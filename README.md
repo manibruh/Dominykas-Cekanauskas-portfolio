@@ -31,20 +31,23 @@ A statistical comparison of three promotions for a new menu item across 137 stor
 
 **Files:** `.sql` scripts, charts, report and presentation links
 
-### 4. [Chess Capture Checker (Python)](./Python%20example%20-%20A%20Chess%20Question)
+### 4. [Spotify Top 50 Tracks of 2020 – Exploratory Analysis (Python)](./Python%20example%20-%20Spotify%20Top%2050%20Analysis)
 
-An interactive Python program that answers one chess question: given 1 white piece and up to 16 black pieces, which black pieces can the white piece capture? Includes:
+An exploratory analysis of Kaggle's Spotify Top 50 Tracks of 2020 dataset (50 tracks with artist, album, genre and Spotify audio features), done in pandas. Includes:
 
-- Two input modes: manual entry or random generation of a full starting position
-- Input validation with clear error messages (unknown pieces, occupied squares, pawns on the first/last rank, duplicate king)
-- Capture detection built on the `python-chess` library, correctly handling blocked paths and pawn diagonal captures
-- Visual SVG board highlighting capturable pieces and every square the white piece attacks if nothing blocked it
-- Runs in Google Colab or VS Code (Jupyter), with a text summary of capturable pieces
+- Data cleaning: missing values, duplicate rows and columns, and outlier detection with the IQR rule (outliers flagged but kept, since the values are real)
+- Feature profiling: observations, numeric vs categorical features
+- Popularity questions by artist, album and genre, with ties handled explicitly, plus longest and shortest tracks
+- Interactive question menu filtering tracks by danceability and loudness thresholds
+- Correlation analysis of audio features, with a plain-language strength label for each pair
+- Genre comparison of danceability, loudness and acousticness in a styled table
+- Conclusions with dataset limitations and suggested next steps (streams, chart rank, a non-chart baseline)
+- Finding: energy and loudness are strongly positively correlated (r = 0.79); Pop is the most common genre (14 tracks); Hip-Hop/Rap is the most danceable of the four genres compared
 
-**Files:** `.ipynb` notebook, README with usage instructions and screenshot
+**Files:** `.ipynb` notebook, README with setup instructions (dataset downloads automatically with `kagglehub`)
 
 ## Well-known Tools & Skills
-`SQL (GoogleSQL / BigQuery)` · `Power BI` · `DAX` · `Google Sheets` · `Python`
+`SQL (GoogleSQL / BigQuery)` · `Power BI` · `DAX` · `Google Sheets` · `Python (pandas, NumPy)`
 
 ---
 *This portfolio is a work in progress and will be updated as I complete new projects.*
